@@ -1,0 +1,14 @@
+{
+  "name": "promise-dates",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "test": "node --test",
+    "demo": "node demo.mjs"
+  }
+}

@@ -1,0 +1,9 @@
+*.sqlite*
+.env*
+*.gguf
+*.exe
+*.dll
+node_modules/
+*credentials*
+*client*.json
+*.log
